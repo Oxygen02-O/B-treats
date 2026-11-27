@@ -1,0 +1,3 @@
+user-agent:*
+Allow:/
+sitemap: https://b-trats.vercel.app/sitemap.xml
